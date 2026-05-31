@@ -1,0 +1,36 @@
+{
+  "experiment_id": "exp_case_safe_window",
+  "name": "安全运行窗口",
+  "description": "展示低风险 baseline 工况",
+  "created_at": "2026-05-23T00:00:00",
+  "source": "history",
+  "status": "completed",
+  "state": {
+    "Bt": 5.3,
+    "Ip": 8.0,
+    "ne": 0.42,
+    "Te": 15.0,
+    "P_aux": 28.0,
+    "R": 6.2,
+    "a": 2.0,
+    "q95": 3.5,
+    "Z_eff": 1.8,
+    "mhd_level": 0.18,
+    "rad_fraction": 0.12,
+    "shot_id": "case_safe_window",
+    "timestamp": null,
+    "notes": ""
+  },
+  "last_report": {
+    "risk_level": "safe",
+    "operation_mode": "baseline",
+    "confinement_score": 79.0108267665897,
+    "stability_score": 94.99240833036669,
+    "recommended_actions": [
+      "维持当前工况并持续监测关键约束指标。",
+      "如需提性能，建议小步增量调整并观察反馈。"
+    ]
+  },
+  "_path": "C:\\Users\\duanmuqingyu\\Desktop\\HopE_Agent\\tokamak_stability_agent\\outputs\\experiments\\exp_case_safe_window.json",
+  "updated_at": "2026-05-31T21:09:51"
+}

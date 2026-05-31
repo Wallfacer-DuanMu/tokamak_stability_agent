@@ -1,0 +1,23 @@
+{
+  "experiment_id": "exp_case_near_limit",
+  "name": "接近不稳定边界",
+  "description": "展示 warning 区间",
+  "created_at": "2026-05-23T00:00:00",
+  "source": "history",
+  "status": "completed",
+  "state": {
+    "Bt": 5.1,
+    "Ip": 7.7,
+    "ne": 0.88,
+    "Te": 15.8,
+    "P_aux": 40.0,
+    "R": 6.2,
+    "a": 2.0,
+    "q95": 2.7,
+    "Z_eff": 2.0,
+    "mhd_level": 0.5,
+    "rad_fraction": 0.28,
+    "shot_id": "case_near_limit"
+  },
+  "last_report": null
+}

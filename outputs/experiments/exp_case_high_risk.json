@@ -1,0 +1,43 @@
+{
+  "experiment_id": "exp_case_high_risk",
+  "name": "高风险工况",
+  "description": "展示 risky 与受控退出建议",
+  "created_at": "2026-05-23T00:00:00",
+  "source": "history",
+  "status": "completed",
+  "state": {
+    "Bt": 4.8,
+    "Ip": 7.2,
+    "ne": 1.12,
+    "Te": 19.5,
+    "P_aux": 58.0,
+    "R": 6.2,
+    "a": 2.0,
+    "q95": 2.3,
+    "Z_eff": 2.4,
+    "mhd_level": 0.75,
+    "rad_fraction": 0.56,
+    "shot_id": "case_high_risk",
+    "timestamp": null,
+    "notes": ""
+  },
+  "last_report": {
+    "risk_level": "risky",
+    "operation_mode": "terminate_or_safe_exit",
+    "confinement_score": 0.0,
+    "stability_score": 33.805625000000006,
+    "recommended_actions": [
+      "暂停密度爬升。",
+      "必要时降低燃料注入。",
+      "进入保守运行模式。",
+      "避免进一步提升电流或压力梯度。",
+      "建议终止爬坡。",
+      "减少激进控制动作。",
+      "必要时准备安全停 shot。",
+      "关注辐射损失通道，避免杂质累积继续上升。",
+      "执行安全退出或受控结束流程。"
+    ]
+  },
+  "_path": "C:\\Users\\duanmuqingyu\\Desktop\\HopE_Agent\\tokamak_stability_agent\\outputs\\experiments\\exp_case_high_risk.json",
+  "updated_at": "2026-05-23T13:05:02"
+}

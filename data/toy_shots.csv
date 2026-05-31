@@ -1,0 +1,3 @@
+shot_id,Bt,Ip,ne,Te,P_aux,R,a,q95,Z_eff,mhd_level,rad_fraction
+shot_demo_a,5.0,7.5,10.0,12.0,20.0,6.0,1.9,3.8,1.6,0.15,0.08
+shot_demo_b,5.8,9.8,12.5,17.0,40.0,6.3,2.1,3.0,2.3,0.42,0.22

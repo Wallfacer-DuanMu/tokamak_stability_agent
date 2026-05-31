@@ -1,0 +1,4 @@
+shot_id,Bt,Ip,ne,Te,P_aux,R,a,q95,Z_eff,mhd_level,rad_fraction
+case_safe_window,5.3,8.0,0.42,15.0,28.0,6.2,2.0,3.5,1.8,0.18,0.12
+case_near_limit,5.1,7.7,0.88,15.8,40.0,6.2,2.0,2.7,2.0,0.50,0.28
+case_high_risk,4.8,7.2,1.12,19.5,58.0,6.2,2.0,2.3,2.4,0.75,0.56
